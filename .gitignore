@@ -1,0 +1,3 @@
+# Helper scripts (not needed for the website)
+*.py
+*.ps1
